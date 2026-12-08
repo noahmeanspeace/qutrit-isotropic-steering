@@ -1,0 +1,5243 @@
+{
+ "scope": "continuous unitary orbit; diagnostic only",
+ "training_rays": 2304,
+ "holdout_rays_per_scramble": 18432,
+ "rows": [
+  {
+   "seed": "random_4_2701",
+   "step": 0,
+   "training": 0.4270119070073662,
+   "heldout": [
+    0.4288272144470953,
+    0.42814422737767305,
+    0.4284144662801535,
+    0.4282257590192791
+   ],
+   "mean": 0.42840291678105025,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 46,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.866496800910417,
+    0.9826187228975118,
+    0.7865138054787182,
+    0.3643706707133532
+   ],
+   "cpu_s": 0.1875
+  },
+  {
+   "seed": "random_4_2701",
+   "step": 1,
+   "training": 0.4132704984909342,
+   "heldout": [
+    0.41773406350545716,
+    0.41749565082818474,
+    0.41750735505834147,
+    0.41729408318048955
+   ],
+   "mean": 0.4175077881431183,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 45,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 24,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 30,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999997456828698,
+    0.9999999994498658,
+    0.9999995195580431,
+    7.35309220706465e-07
+   ],
+   "cpu_s": 0.109375
+  },
+  {
+   "seed": "random_4_2701",
+   "step": 2,
+   "training": 0.4125717498243506,
+   "heldout": [
+    0.41732357230572453,
+    0.41706219681979134,
+    0.41717545498935477,
+    0.41691671023726057
+   ],
+   "mean": 0.4171194835880328,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 19,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 24,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 27,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    1.0000000025286535,
+    1.0000000095810873,
+    0.9999999878216618,
+    1.6197621065592638e-10
+   ],
+   "cpu_s": 0.078125
+  },
+  {
+   "seed": "random_4_7183",
+   "step": 0,
+   "training": 0.4208868552617321,
+   "heldout": [
+    0.4232457117862536,
+    0.42325638240066443,
+    0.42296260390889007,
+    0.4232374464009966
+   ],
+   "mean": 0.4231755361242011,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.6030989711926799,
+    0.503904924220947,
+    0.9995784293752464,
+    0.893417675211126
+   ],
+   "cpu_s": 0.203125
+  },
+  {
+   "seed": "random_4_7183",
+   "step": 1,
+   "training": 0.41468151180842083,
+   "heldout": [
+    0.417172926858545,
+    0.41684539879271487,
+    0.4171636915077078,
+    0.41686155773809364
+   ],
+   "mean": 0.4170108937242653,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.9999892273681068,
+    1.0449913919157855e-05,
+    0.9999999970099351,
+    1.0000003257080388
+   ],
+   "cpu_s": 0.203125
+  },
+  {
+   "seed": "random_4_7183",
+   "step": 2,
+   "training": 0.4144734175177528,
+   "heldout": [
+    0.4171342416581062,
+    0.4168460335166597,
+    0.41714357548370307,
+    0.4169059432261679
+   ],
+   "mean": 0.4170074484711592,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 31,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 42,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999999980205139,
+    2.9652220086101863e-09,
+    1.0000000019730955,
+    0.9999999970411568
+   ],
+   "cpu_s": 0.140625
+  },
+  {
+   "seed": "random_4_4901",
+   "step": 0,
+   "training": 0.4426923855235081,
+   "heldout": [
+    0.44090426215855005,
+    0.44196752512924775,
+    0.4410735781512706,
+    0.4412500330576483
+   ],
+   "mean": 0.4412988496241792,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 46,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.8351224787303733,
+    0.9383578336803378,
+    0.7684316257097629,
+    0.458088061879527
+   ],
+   "cpu_s": 0.1875
+  },
+  {
+   "seed": "random_4_4901",
+   "step": 1,
+   "training": 0.41608136250542055,
+   "heldout": [
+    0.4173513667750896,
+    0.41772609717771897,
+    0.41734468717176615,
+    0.41722047640221455
+   ],
+   "mean": 0.4174106568816973,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 48,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 24,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 34,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999997078974767,
+    0.9999999994798043,
+    0.999999717232366,
+    5.753903554416828e-07
+   ],
+   "cpu_s": 0.09375
+  },
+  {
+   "seed": "random_4_4901",
+   "step": 2,
+   "training": 0.4157296927640316,
+   "heldout": [
+    0.4172429633003246,
+    0.4175741527841129,
+    0.41713120526392455,
+    0.4170197904830695
+   ],
+   "mean": 0.4172420279578579,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 19,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 25,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 32,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999999971890131,
+    0.9999999992612238,
+    1.0000000040289505,
+    -1.1856784612541853e-09
+   ],
+   "cpu_s": 0.09375
+  },
+  {
+   "seed": "random_4_6431",
+   "step": 0,
+   "training": 0.4544015649044043,
+   "heldout": [
+    0.4491834392589892,
+    0.45004107676140004,
+    0.4489023444154129,
+    0.44996025293920394
+   ],
+   "mean": 0.4495217783437515,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.7402905373169385,
+    0.6018257637953774,
+    0.7469012725172133,
+    0.9109824263704712
+   ],
+   "cpu_s": 0.1875
+  },
+  {
+   "seed": "random_4_6431",
+   "step": 1,
+   "training": 0.4279192747431304,
+   "heldout": [
+    0.42266805569232835,
+    0.42354129036682175,
+    0.4225303583616803,
+    0.4235725085386426
+   ],
+   "mean": 0.42307805323986825,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 62,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.9241964869171746,
+    0.14397332518340936,
+    0.9318311258927334,
+    0.9999990620066849
+   ],
+   "cpu_s": 0.1875
+  },
+  {
+   "seed": "random_4_6431",
+   "step": 2,
+   "training": 0.4185697325209207,
+   "heldout": [
+    0.4175375063438991,
+    0.4175694458493559,
+    0.41726375583148007,
+    0.41742222926404643
+   ],
+   "mean": 0.41744823432219536,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 55,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 29,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 45,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999999274664523,
+    8.162960519200622e-08,
+    0.9999999911812738,
+    0.9999999997226687
+   ],
+   "cpu_s": 0.140625
+  },
+  {
+   "seed": "near_4_2701",
+   "step": 0,
+   "training": 0.4208968146774815,
+   "heldout": [
+    0.4205360258031871,
+    0.4204713647745183,
+    0.420473926900957,
+    0.42049171613304
+   ],
+   "mean": 0.42049325840292556,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.9875002248324685,
+    0.9893275135679253,
+    0.991677598201784,
+    0.031494663397821344
+   ],
+   "cpu_s": 0.15625
+  },
+  {
+   "seed": "near_4_2701",
+   "step": 1,
+   "training": 0.41722743431797393,
+   "heldout": [
+    0.41674569171813924,
+    0.41668069195158364,
+    0.4166666036280451,
+    0.4166726035270599
+   ],
+   "mean": 0.416691397706207,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 47,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 18,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 47,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999999947777071,
+    0.9999999989107312,
+    0.999999999393174,
+    6.918387209954408e-09
+   ],
+   "cpu_s": 0.109375
+  },
+  {
+   "seed": "near_4_2701",
+   "step": 2,
+   "training": 0.41721878455986783,
+   "heldout": [
+    0.4167482827831712,
+    0.41668776224066617,
+    0.4166702871668969,
+    0.4166806236958407
+   ],
+   "mean": 0.4166967389716437,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 12,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 24,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 40,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    1.0000000006804397,
+    1.0000000004975163,
+    0.9999999982276973,
+    5.943464542364754e-10
+   ],
+   "cpu_s": 0.078125
+  },
+  {
+   "seed": "near_4_7183",
+   "step": 0,
+   "training": 0.4213833312362678,
+   "heldout": [
+    0.4211760426860946,
+    0.421093336564915,
+    0.4210966933138584,
+    0.4211120191375807
+   ],
+   "mean": 0.42111952292561217,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 60,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 58,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.9983703805510696,
+    0.9765578148127991,
+    0.9775444836023178,
+    0.047527321033812325
+   ],
+   "cpu_s": 0.140625
+  },
+  {
+   "seed": "near_4_7183",
+   "step": 1,
+   "training": 0.41722394746293895,
+   "heldout": [
+    0.41674469251787766,
+    0.41668549674365646,
+    0.4166676076764751,
+    0.4166803012119445
+   ],
+   "mean": 0.4166945245374884,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 44,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 17,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 42,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999999997110107,
+    0.999999976201821,
+    0.9999999964396443,
+    2.764752343197244e-08
+   ],
+   "cpu_s": 0.109375
+  },
+  {
+   "seed": "near_4_7183",
+   "step": 2,
+   "training": 0.41720506387760686,
+   "heldout": [
+    0.416737606290327,
+    0.41668957125773015,
+    0.4166669460270989,
+    0.4166793214557551
+   ],
+   "mean": 0.4166933612577278,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 14,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 25,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 35,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999999996377285,
+    1.000000000332992,
+    0.9999999999712221,
+    5.805263048535282e-11
+   ],
+   "cpu_s": 0.078125
+  },
+  {
+   "seed": "near_4_4901",
+   "step": 0,
+   "training": 0.42262659396153057,
+   "heldout": [
+    0.4223014320481189,
+    0.42223224092452616,
+    0.4222399038559411,
+    0.42225229217244
+   ],
+   "mean": 0.42225646725025656,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 57,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 59,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.9631752313313655,
+    0.9912468043794673,
+    0.9799714590711274,
+    0.06560650521803925
+   ],
+   "cpu_s": 0.15625
+  },
+  {
+   "seed": "near_4_4901",
+   "step": 1,
+   "training": 0.41720356066262354,
+   "heldout": [
+    0.41675816783984154,
+    0.4166963044126768,
+    0.4166755991775455,
+    0.41669525583457634
+   ],
+   "mean": 0.41670633181616,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 48,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 22,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 32,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999999858008153,
+    0.999999999778678,
+    0.9999999998447171,
+    1.4575771190839973e-08
+   ],
+   "cpu_s": 0.109375
+  },
+  {
+   "seed": "near_4_4901",
+   "step": 2,
+   "training": 0.4171986043579451,
+   "heldout": [
+    0.41676082362384825,
+    0.4166994099796457,
+    0.41668026421446613,
+    0.41669703403076974
+   ],
+   "mean": 0.4167093829621825,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 16,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 23,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 29,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999999999208264,
+    0.999999998838667,
+    1.0000000007826813,
+    4.57825049180152e-10
+   ],
+   "cpu_s": 0.078125
+  },
+  {
+   "seed": "near_4_6431",
+   "step": 0,
+   "training": 0.4198521609141547,
+   "heldout": [
+    0.41944711148665975,
+    0.4193831710531686,
+    0.419379303302399,
+    0.41940111686738535
+   ],
+   "mean": 0.4194026756774032,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 52,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.9930001453893538,
+    0.9939644317245022,
+    0.8963467219821561,
+    0.11668870090398752
+   ],
+   "cpu_s": 0.1875
+  },
+  {
+   "seed": "near_4_6431",
+   "step": 1,
+   "training": 0.4171107868678488,
+   "heldout": [
+    0.416758242204797,
+    0.41669588093044513,
+    0.41668575315790096,
+    0.4166899670588436
+   ],
+   "mean": 0.41670746083799665,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 49,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 21,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 29,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    1.0000000000190845,
+    0.9999999999483538,
+    0.9999999913048331,
+    8.727731308303015e-09
+   ],
+   "cpu_s": 0.125
+  },
+  {
+   "seed": "near_4_6431",
+   "step": 2,
+   "training": 0.41707960761628066,
+   "heldout": [
+    0.41675794533195915,
+    0.4166960597011555,
+    0.416694258368077,
+    0.41668962901564416
+   ],
+   "mean": 0.4167094731042089,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 16,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 23,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 33,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999999998265178,
+    0.9999999998247476,
+    1.0000000002487017,
+    9.999768912043307e-11
+   ],
+   "cpu_s": 0.078125
+  },
+  {
+   "seed": "random_5_2701",
+   "step": 0,
+   "training": 0.4540930681246442,
+   "heldout": [
+    0.45784809669226595,
+    0.45730075815149596,
+    0.457884464817239,
+    0.45684691072166844
+   ],
+   "mean": 0.4574700575956673,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 64,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.46373708810238484,
+    0.8856993748851154,
+    0.3779781035540236,
+    0.6045427900371023,
+    0.6680426434213732
+   ],
+   "cpu_s": 0.203125
+  },
+  {
+   "seed": "random_5_2701",
+   "step": 1,
+   "training": 0.4143046507539513,
+   "heldout": [
+    0.41801093732006667,
+    0.41781317682062225,
+    0.41786312556130245,
+    0.417191554164264
+   ],
+   "mean": 0.41771969846656387,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    2.364537522272779e-05,
+    0.9999999992855214,
+    5.320083434103376e-07,
+    0.9999813843374621,
+    0.9999944389934505
+   ],
+   "cpu_s": 0.21875
+  },
+  {
+   "seed": "random_5_2701",
+   "step": 2,
+   "status": "AlmostSolved",
+   "decision": "discard update",
+   "cpu_s": 0.0
+  },
+  {
+   "seed": "random_5_7183",
+   "step": 0,
+   "training": 0.46764607700184396,
+   "heldout": [
+    0.4674977116570087,
+    0.4676864928384512,
+    0.467459559931409,
+    0.4673103243028125
+   ],
+   "mean": 0.4674885221824203,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.5018267435309784,
+    0.4750996084927715,
+    0.6451459911083851,
+    0.8524962376777125,
+    0.5254314191901522
+   ],
+   "cpu_s": 0.21875
+  },
+  {
+   "seed": "random_5_7183",
+   "step": 1,
+   "training": 0.4240753983140287,
+   "heldout": [
+    0.42286670610187216,
+    0.4232770613319033,
+    0.4226267870633535,
+    0.4229246910289151
+   ],
+   "mean": 0.42292381138151103,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 38,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    5.697625234580795e-07,
+    0.8963659746161492,
+    0.9163838953582945,
+    0.9999998895381241,
+    0.18724967072490561
+   ],
+   "cpu_s": 0.1875
+  },
+  {
+   "seed": "random_5_7183",
+   "step": 2,
+   "training": 0.4166495118551917,
+   "heldout": [
+    0.4170081846946201,
+    0.4172363716312728,
+    0.41681023792329486,
+    0.41687397043173713
+   ],
+   "mean": 0.41698219117023116,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 43,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 22,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 33,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    1.8832219251910126e-08,
+    0.9999999097082083,
+    0.9999993912325074,
+    0.9999999977746237,
+    6.824524414867617e-07
+   ],
+   "cpu_s": 0.109375
+  },
+  {
+   "seed": "random_5_4901",
+   "step": 0,
+   "training": 0.44980544676397527,
+   "heldout": [
+    0.4511650137581724,
+    0.4505278274085073,
+    0.451820331372107,
+    0.45180970497868256
+   ],
+   "mean": 0.4513307193793673,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.42964558252278473,
+    0.6486868577313568,
+    0.7202975620984032,
+    0.615493510782514,
+    0.5858764868649411
+   ],
+   "cpu_s": 0.1875
+  },
+  {
+   "seed": "random_5_4901",
+   "step": 1,
+   "training": 0.4204084455918716,
+   "heldout": [
+    0.42303895848999645,
+    0.42260898149692605,
+    0.4235844065715382,
+    0.42309637437964775
+   ],
+   "mean": 0.42308218023452715,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 64,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    4.305139026121437e-06,
+    0.999995619492158,
+    0.8414850949363593,
+    0.7326554672484421,
+    0.4258595131840155
+   ],
+   "cpu_s": 0.1875
+  },
+  {
+   "seed": "random_5_4901",
+   "step": 2,
+   "training": 0.4155623418668189,
+   "heldout": [
+    0.4171768981331902,
+    0.4167350331043563,
+    0.4170085704572231,
+    0.41725133016194155
+   ],
+   "mean": 0.4170429579641778,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 43,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 25,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 35,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    4.741440928073127e-10,
+    0.999999999141354,
+    0.9999999163031866,
+    0.9999996112083327,
+    4.7287298307571357e-07
+   ],
+   "cpu_s": 0.125
+  },
+  {
+   "seed": "random_5_6431",
+   "step": 0,
+   "training": 0.46299718847519794,
+   "heldout": [
+    0.45842509201760384,
+    0.45896627326713146,
+    0.4580635684827173,
+    0.4595109915303111
+   ],
+   "mean": 0.4587414813244409,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 58,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.24698529731152738,
+    0.2841662365483744,
+    0.8812105213326347,
+    0.8013519680248609,
+    0.7862859767826031
+   ],
+   "cpu_s": 0.1875
+  },
+  {
+   "seed": "random_5_6431",
+   "step": 1,
+   "training": 0.4182478945088949,
+   "heldout": [
+    0.41702119989712005,
+    0.4174189238194238,
+    0.4165972816763756,
+    0.4181798332344601
+   ],
+   "mean": 0.4173043096568449,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 33,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 32,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 39,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    1.251942799617313e-06,
+    3.634753204746284e-07,
+    0.9999999976769662,
+    0.9999997404065383,
+    0.9999986464983756
+   ],
+   "cpu_s": 0.09375
+  },
+  {
+   "seed": "random_5_6431",
+   "step": 2,
+   "training": 0.4177913670110754,
+   "heldout": [
+    0.41685780107430787,
+    0.4172663474701898,
+    0.4164921633878323,
+    0.4180209836413884
+   ],
+   "mean": 0.4171593238934296,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 22,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 27,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 35,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    4.645316282550493e-09,
+    4.23331906823271e-09,
+    0.9999999964248856,
+    1.0000000015201338,
+    0.9999999931763441
+   ],
+   "cpu_s": 0.109375
+  },
+  {
+   "seed": "near_5_2701",
+   "step": 0,
+   "training": 0.4247909372205554,
+   "heldout": [
+    0.42461380652917247,
+    0.4245359278848544,
+    0.42453723639256025,
+    0.42454145944017774
+   ],
+   "mean": 0.42455710756169124,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.9016229519331997,
+    0.923911979926768,
+    0.9877450689602909,
+    0.09000296702243733,
+    0.09671703215730479
+   ],
+   "cpu_s": 0.140625
+  },
+  {
+   "seed": "near_5_2701",
+   "step": 1,
+   "training": 0.41710601792473134,
+   "heldout": [
+    0.41675449010252574,
+    0.41668791047674025,
+    0.41671570722909745,
+    0.4167006319568013
+   ],
+   "mean": 0.41671468494129116,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 49,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 23,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 34,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999999920814036,
+    0.9999999859596518,
+    0.9999999997740389,
+    1.42268666183789e-08,
+    7.958038960948785e-09
+   ],
+   "cpu_s": 0.125
+  },
+  {
+   "seed": "near_5_2701",
+   "step": 2,
+   "training": 0.4170722734813495,
+   "heldout": [
+    0.41673924707368776,
+    0.41668204838389117,
+    0.416710808520448,
+    0.41668404114729524
+   ],
+   "mean": 0.4167040362813305,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 17,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 22,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 24,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999999988814023,
+    1.0000000027188416,
+    0.9999999988739681,
+    -4.874201552978898e-11,
+    -4.2547075005567506e-10
+   ],
+   "cpu_s": 0.078125
+  },
+  {
+   "seed": "near_5_7183",
+   "step": 0,
+   "training": 0.42800100958020004,
+   "heldout": [
+    0.4276848371262507,
+    0.42761673992547833,
+    0.42768696544098184,
+    0.42764293682708043
+   ],
+   "mean": 0.4276578698299478,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.9344339295300812,
+    0.9565393702299756,
+    0.8748923118839588,
+    0.1363552751026032,
+    0.09777911325338134
+   ],
+   "cpu_s": 0.21875
+  },
+  {
+   "seed": "near_5_7183",
+   "step": 1,
+   "training": 0.4170685866103449,
+   "heldout": [
+    0.4167122585490149,
+    0.4166773167694911,
+    0.41667590823029604,
+    0.41669788727246765
+   ],
+   "mean": 0.4166908427053174,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 44,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 22,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 32,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999999908616176,
+    0.999999999938399,
+    0.9999999107789859,
+    8.916011257795993e-08,
+    9.260885128595593e-09
+   ],
+   "cpu_s": 0.109375
+  },
+  {
+   "seed": "near_5_7183",
+   "step": 2,
+   "training": 0.41705075323631047,
+   "heldout": [
+    0.4167290705274992,
+    0.4166818422440961,
+    0.4166893622751756,
+    0.4166928325563104
+   ],
+   "mean": 0.4166982769007703,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 17,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 16,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 26,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    1.0000000027805336,
+    0.9999999998888113,
+    0.9999999979221115,
+    -5.891485024654064e-10,
+    -4.059251789329606e-11
+   ],
+   "cpu_s": 0.078125
+  },
+  {
+   "seed": "near_5_4901",
+   "step": 0,
+   "training": 0.439428779493162,
+   "heldout": [
+    0.4391836048627758,
+    0.4390841435981288,
+    0.43918981207800917,
+    0.4390870850857177
+   ],
+   "mean": 0.43913616140615785,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.939325576469613,
+    0.9098621277943733,
+    0.9249522702246302,
+    0.12625322869588523,
+    0.0996067968154986
+   ],
+   "cpu_s": 0.1875
+  },
+  {
+   "seed": "near_5_4901",
+   "step": 1,
+   "training": 0.4169569009662668,
+   "heldout": [
+    0.41674775888649107,
+    0.41660983562091636,
+    0.4167814592097817,
+    0.41669393552735967
+   ],
+   "mean": 0.4167082473111372,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 47,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 25,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 32,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999999965669104,
+    0.9999999487289749,
+    0.9999999908385852,
+    1.2255914665874768e-08,
+    5.160961751631208e-08
+   ],
+   "cpu_s": 0.125
+  },
+  {
+   "seed": "near_5_4901",
+   "step": 2,
+   "training": 0.416905665056495,
+   "heldout": [
+    0.41674255685944733,
+    0.4165908386166239,
+    0.41679111081942416,
+    0.41667323747255886
+   ],
+   "mean": 0.41669943594201353,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 14,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 22,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 23,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    1.0000000022814455,
+    0.9999999995299944,
+    0.999999999488699,
+    -3.9539032006251996e-10,
+    -9.047484659463096e-10
+   ],
+   "cpu_s": 0.078125
+  },
+  {
+   "seed": "near_5_6431",
+   "step": 0,
+   "training": 0.43500150188768305,
+   "heldout": [
+    0.43469180238330385,
+    0.43461169710846054,
+    0.4346228561433537,
+    0.43463972872141865
+   ],
+   "mean": 0.4346415210891341,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.9553210867330042,
+    0.9459926265652917,
+    0.9123050657899916,
+    0.13817475174288052,
+    0.04820646916883238
+   ],
+   "cpu_s": 0.234375
+  },
+  {
+   "seed": "near_5_6431",
+   "step": 1,
+   "training": 0.41704519251705763,
+   "heldout": [
+    0.416740800965157,
+    0.41670254332935086,
+    0.41670764828770135,
+    0.41681403047393095
+   ],
+   "mean": 0.41674125576403503,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 42,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 22,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 32,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999999993057993,
+    0.9999999972406232,
+    0.9999999585466388,
+    3.976916165155033e-08,
+    5.137776959652849e-09
+   ],
+   "cpu_s": 0.109375
+  },
+  {
+   "seed": "near_5_6431",
+   "step": 2,
+   "training": 0.41700399485944545,
+   "heldout": [
+    0.4167252105075419,
+    0.4166916469575053,
+    0.4167114284492835,
+    0.4167997344079792
+   ],
+   "mean": 0.4167320050805775,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 19,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 20,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 27,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    1.0000000004631844,
+    0.9999999997851833,
+    0.9999999995025296,
+    7.172411648810861e-11,
+    1.773794897045505e-10
+   ],
+   "cpu_s": 0.09375
+  },
+  {
+   "seed": "random_6_2701",
+   "step": 0,
+   "training": 0.46051941075264236,
+   "heldout": [
+    0.46227135125705887,
+    0.4622597313406215,
+    0.462474627928385,
+    0.46196187555156043
+   ],
+   "mean": 0.46224189651940645,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.22163308207833904,
+    0.8709673347081406,
+    0.3879630722075059,
+    0.5184400937012589,
+    0.59413159237566,
+    0.40686482492909615
+   ],
+   "cpu_s": 0.203125
+  },
+  {
+   "seed": "random_6_2701",
+   "step": 1,
+   "training": 0.42067001838012785,
+   "heldout": [
+    0.42344734459926836,
+    0.4231659745514838,
+    0.4231482442339417,
+    0.42325608969177286
+   ],
+   "mean": 0.4232544132691167,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 58,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    1.9442752277321324e-07,
+    0.9999998015513105,
+    4.1452731725390803e-07,
+    0.9547698108749134,
+    0.7846927723938164,
+    0.2605370062252027
+   ],
+   "cpu_s": 0.1875
+  },
+  {
+   "seed": "random_6_2701",
+   "step": 2,
+   "training": 0.41468862930893374,
+   "heldout": [
+    0.41710429263834864,
+    0.41678820829830815,
+    0.4166186892803954,
+    0.4170468111748537
+   ],
+   "mean": 0.4168895003479765,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 48,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 21,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 32,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    2.8347062904823215e-10,
+    0.9999999999604849,
+    2.7638572091674667e-10,
+    0.9999999997350649,
+    0.9999999906973498,
+    9.04726246103346e-09
+   ],
+   "cpu_s": 0.125
+  },
+  {
+   "seed": "random_6_7183",
+   "step": 0,
+   "training": 0.43486722045716764,
+   "heldout": [
+    0.43651106836119613,
+    0.43708262880668014,
+    0.4375891800667583,
+    0.43711560670114624
+   ],
+   "mean": 0.43707462098394523,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.5115422648518734,
+    0.09352609110689311,
+    0.7587709276351524,
+    0.7570709010134775,
+    0.3800559609974506,
+    0.4990338543951534
+   ],
+   "cpu_s": 0.265625
+  },
+  {
+   "seed": "random_6_7183",
+   "step": 1,
+   "training": 0.41540427834613614,
+   "heldout": [
+    0.4170622886095491,
+    0.41716862572728675,
+    0.41766162947725094,
+    0.4173463613508889
+   ],
+   "mean": 0.41730972629124397,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.9999881670837707,
+    8.273142255614555e-07,
+    0.9999984240224762,
+    0.9999987062496727,
+    2.042732121341729e-06,
+    1.18325977335712e-05
+   ],
+   "cpu_s": 0.25
+  },
+  {
+   "seed": "random_6_7183",
+   "step": 2,
+   "training": 0.4152808627673846,
+   "heldout": [
+    0.4170695764252981,
+    0.41726434884903735,
+    0.4177335087171206,
+    0.4173979315114145
+   ],
+   "mean": 0.41736634137571765,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 46,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 22,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 23,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    1.0000000026356732,
+    3.774414148675476e-11,
+    1.0000000017586124,
+    0.9999999950042612,
+    1.9384709266225582e-11,
+    5.442063693034597e-10
+   ],
+   "cpu_s": 0.125
+  },
+  {
+   "seed": "random_6_4901",
+   "step": 0,
+   "training": 0.4952602583040967,
+   "heldout": [
+    0.4933755852229592,
+    0.4928446668241503,
+    0.49294961587406605,
+    0.49351672330534424
+   ],
+   "mean": 0.4931716478066299,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.3710338344912395,
+    0.7262035879512428,
+    0.7734245071025657,
+    0.21783471399386156,
+    0.5882714653165797,
+    0.3232318911445114
+   ],
+   "cpu_s": 0.203125
+  },
+  {
+   "seed": "random_6_4901",
+   "step": 1,
+   "status": "AlmostSolved",
+   "decision": "discard update",
+   "cpu_s": 0.015625
+  },
+  {
+   "seed": "random_6_6431",
+   "step": 0,
+   "training": 0.5031847062777183,
+   "heldout": [
+    0.5058671674022944,
+    0.5055180652501239,
+    0.5053668594612971,
+    0.5048426521151844
+   ],
+   "mean": 0.505398686057225,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.16709788769233735,
+    0.5106501901335371,
+    0.7278762483505771,
+    0.7189577846240807,
+    0.2602487073724017,
+    0.6151691818270666
+   ],
+   "cpu_s": 0.21875
+  },
+  {
+   "seed": "random_6_6431",
+   "step": 1,
+   "training": 0.4237450119489763,
+   "heldout": [
+    0.4274217356276997,
+    0.4268697011545076,
+    0.4272943365981815,
+    0.4263504157550807
+   ],
+   "mean": 0.4269840472838674,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    1.2278878646622908e-08,
+    0.5934307395230454,
+    0.9874529520405531,
+    0.9252420588869592,
+    4.564334356766939e-09,
+    0.49387423266461505
+   ],
+   "cpu_s": 0.21875
+  },
+  {
+   "seed": "random_6_6431",
+   "step": 2,
+   "status": "AlmostSolved",
+   "decision": "discard update",
+   "cpu_s": 0.0
+  },
+  {
+   "seed": "near_6_2701",
+   "step": 0,
+   "training": 0.43489258336055686,
+   "heldout": [
+    0.4345431738148214,
+    0.4344929184567532,
+    0.43454175454358623,
+    0.4345651219321684
+   ],
+   "mean": 0.43453574218683233,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.89554297339428,
+    0.8369178222548354,
+    0.9441257016744861,
+    0.09237096404419166,
+    0.11629118161081757,
+    0.1147513570213892
+   ],
+   "cpu_s": 0.21875
+  },
+  {
+   "seed": "near_6_2701",
+   "step": 1,
+   "training": 0.4171485847545984,
+   "heldout": [
+    0.4167433101439426,
+    0.4167002525944883,
+    0.416698678310399,
+    0.41673162054515156
+   ],
+   "mean": 0.41671846539849533,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 40,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 19,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 31,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999998115175056,
+    0.9999999592397965,
+    0.999999999277533,
+    1.8831951536311246e-07,
+    1.995930451885899e-08,
+    2.1686345022418934e-08
+   ],
+   "cpu_s": 0.125
+  },
+  {
+   "seed": "near_6_2701",
+   "step": 2,
+   "training": 0.41712446116084445,
+   "heldout": [
+    0.41673045821565413,
+    0.4166902075027007,
+    0.41668728463527105,
+    0.41672417447444454
+   ],
+   "mean": 0.4167080312070176,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 17,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 21,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 38,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999999996277357,
+    0.9999999999046598,
+    1.0000000012973105,
+    -9.055661326196181e-10,
+    2.315102739533006e-10,
+    -1.556500384756984e-10
+   ],
+   "cpu_s": 0.125
+  },
+  {
+   "seed": "near_6_7183",
+   "step": 0,
+   "training": 0.4324339581511213,
+   "heldout": [
+    0.4320358864035049,
+    0.43194475281179395,
+    0.43199032809361976,
+    0.43198735909110414
+   ],
+   "mean": 0.43198958160000567,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.928311450611972,
+    0.8420239968059487,
+    0.9132164074066967,
+    0.11918428607182965,
+    0.07660882486636908,
+    0.12065503423718409
+   ],
+   "cpu_s": 0.265625
+  },
+  {
+   "seed": "near_6_7183",
+   "step": 1,
+   "training": 0.41709556345141036,
+   "heldout": [
+    0.416730553168938,
+    0.41666317041555584,
+    0.41671540518437095,
+    0.41673466886429883
+   ],
+   "mean": 0.4167109494082909,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 39,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 23,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 36,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999998909983383,
+    0.9999988961861369,
+    0.9999990972023589,
+    1.1152410900379534e-07,
+    9.010920962207713e-07,
+    1.1029969607402e-06
+   ],
+   "cpu_s": 0.140625
+  },
+  {
+   "seed": "near_6_7183",
+   "step": 2,
+   "training": 0.4170622540714767,
+   "heldout": [
+    0.41675202973080183,
+    0.4166790196642477,
+    0.4167414542465122,
+    0.4167690278537982
+   ],
+   "mean": 0.41673538287384004,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 18,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 22,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 34,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.99999999964793,
+    0.9999999999051503,
+    0.9999999994922723,
+    7.164012473447803e-10,
+    3.1208338780071894e-10,
+    -7.383764592612385e-11
+   ],
+   "cpu_s": 0.109375
+  },
+  {
+   "seed": "near_6_4901",
+   "step": 0,
+   "training": 0.4337654576875787,
+   "heldout": [
+    0.4337862991702336,
+    0.4336757871991668,
+    0.4337159797499595,
+    0.43374355798460273
+   ],
+   "mean": 0.43373040602599067,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.9245862775904374,
+    0.9112025046025228,
+    0.9621450794481513,
+    0.037825962262081556,
+    0.10196707563931348,
+    0.062273100457493145
+   ],
+   "cpu_s": 0.203125
+  },
+  {
+   "seed": "near_6_4901",
+   "step": 1,
+   "training": 0.4170530278091813,
+   "heldout": [
+    0.41673440497381264,
+    0.41667788425986085,
+    0.4166978860663484,
+    0.4166598967198114
+   ],
+   "mean": 0.4166925180049583,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 44,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 22,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 32,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999999949688289,
+    0.9999999582969868,
+    0.9999999999507942,
+    2.6492101638170515e-09,
+    3.666751071593111e-08,
+    7.466668140103321e-09
+   ],
+   "cpu_s": 0.125
+  },
+  {
+   "seed": "near_6_4901",
+   "step": 2,
+   "training": 0.41703945660844977,
+   "heldout": [
+    0.41672794074956887,
+    0.41666845398536445,
+    0.4166909558487931,
+    0.4166578606941116
+   ],
+   "mean": 0.4166863028194595,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 17,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 23,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 38,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999999939751096,
+    1.0000000053371,
+    1.00000000001561,
+    2.1239262697508224e-10,
+    2.2669165636292875e-10,
+    2.3309493892052573e-10
+   ],
+   "cpu_s": 0.09375
+  },
+  {
+   "seed": "near_6_6431",
+   "step": 0,
+   "training": 0.4328600519645486,
+   "heldout": [
+    0.43284183160907463,
+    0.43277981119202147,
+    0.4328427110229719,
+    0.4328195869531063
+   ],
+   "mean": 0.4328209851942936,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.9578937000529782,
+    0.9239405200799572,
+    0.8989852511750696,
+    0.11082568607342626,
+    0.021845764169969716,
+    0.08650907844859812
+   ],
+   "cpu_s": 0.234375
+  },
+  {
+   "seed": "near_6_6431",
+   "step": 1,
+   "training": 0.4171461548274035,
+   "heldout": [
+    0.4167664563322497,
+    0.4167303235345306,
+    0.4166983513175943,
+    0.4167406530561864
+   ],
+   "mean": 0.41673394606014025,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 41,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 24,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 35,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999999988481335,
+    0.9999998148671004,
+    0.9999998921765751,
+    3.612925290255922e-08,
+    7.335271293676878e-08,
+    1.8462622523578935e-07
+   ],
+   "cpu_s": 0.125
+  },
+  {
+   "seed": "near_6_6431",
+   "step": 2,
+   "training": 0.4171198326329509,
+   "heldout": [
+    0.4167836651526435,
+    0.41676152030280605,
+    0.4167178435282343,
+    0.4167692374151885
+   ],
+   "mean": 0.4167580665997181,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 19,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 20,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 38,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    1.0000000007629533,
+    1.0000000004771197,
+    0.999999995144363,
+    1.6181890046563232e-09,
+    1.9684542927074048e-09,
+    2.892099583769912e-11
+   ],
+   "cpu_s": 0.109375
+  },
+  {
+   "seed": "random_7_2701",
+   "step": 0,
+   "training": 0.46951869236300525,
+   "heldout": [
+    0.47064348262367867,
+    0.470718393331551,
+    0.4700929573347067,
+    0.470460210290109
+   ],
+   "mean": 0.47047876089501134,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.19016464699447239,
+    0.8432270074012098,
+    0.5066424758035328,
+    0.3633859644548417,
+    0.4685390516097228,
+    0.14859114875556168,
+    0.4794497049806593
+   ],
+   "cpu_s": 0.234375
+  },
+  {
+   "seed": "random_7_2701",
+   "step": 1,
+   "training": 0.4161412914513165,
+   "heldout": [
+    0.41701804427124844,
+    0.4170622390986122,
+    0.4173183174247841,
+    0.41694657622821374
+   ],
+   "mean": 0.41708629425571464,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    6.633271596980983e-07,
+    0.9999999991857795,
+    0.9999967540838167,
+    3.382648653305643e-06,
+    0.9999957035168494,
+    3.210092150323616e-07,
+    3.1762285307174286e-06
+   ],
+   "cpu_s": 0.234375
+  },
+  {
+   "seed": "random_7_2701",
+   "step": 2,
+   "training": 0.41569938126408024,
+   "heldout": [
+    0.4170870171776011,
+    0.4170538621328902,
+    0.4173914873816904,
+    0.4168407750076871
+   ],
+   "mean": 0.41709328542496715,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 41,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 25,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 35,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    3.3504152971506286e-10,
+    0.9999999985787358,
+    0.9999999997268176,
+    2.557888363575726e-09,
+    0.9999999973140992,
+    2.892461642979117e-10,
+    1.1983772668957045e-09
+   ],
+   "cpu_s": 0.15625
+  },
+  {
+   "seed": "random_7_7183",
+   "step": 0,
+   "training": 0.45479115256348984,
+   "heldout": [
+    0.45654633912666776,
+    0.4563407856998717,
+    0.45647284066362886,
+    0.456367109330969
+   ],
+   "mean": 0.45643176870528435,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.2749274823803823,
+    0.5700518836450024,
+    0.8894236004137771,
+    0.3724392255869954,
+    0.21992341696028733,
+    0.2905083299740565,
+    0.38272606103949847
+   ],
+   "cpu_s": 0.25
+  },
+  {
+   "seed": "random_7_7183",
+   "step": 1,
+   "training": 0.4158646718333897,
+   "heldout": [
+    0.4170180039911143,
+    0.4169691408042135,
+    0.41715820627730066,
+    0.4171425956784103
+   ],
+   "mean": 0.4170719866877597,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    3.990465243145219e-06,
+    0.9999901231878249,
+    0.9999999984685478,
+    5.824437132827066e-06,
+    4.370466800635959e-06,
+    1.3313292526338902e-05,
+    0.999982379681922
+   ],
+   "cpu_s": 0.25
+  },
+  {
+   "seed": "random_7_7183",
+   "step": 2,
+   "training": 0.41558576209026155,
+   "heldout": [
+    0.4169475780733498,
+    0.4168876786071779,
+    0.41713531024449507,
+    0.417080712062156
+   ],
+   "mean": 0.4170128197467947,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 57,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 29,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 30,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    1.3815578842433983e-09,
+    0.9999999983650244,
+    0.9999999994970983,
+    1.5359809540358853e-09,
+    1.464837244317282e-09,
+    6.371087504027859e-10,
+    0.9999999971183917
+   ],
+   "cpu_s": 0.140625
+  },
+  {
+   "seed": "random_7_4901",
+   "step": 0,
+   "training": 0.5351589554546009,
+   "heldout": [
+    0.5320653571966847,
+    0.531887251091065,
+    0.5323363814911601,
+    0.5320644158567167
+   ],
+   "mean": 0.5320883514089066,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.21854592658306402,
+    0.6634538762939934,
+    0.5371806854819967,
+    0.3098539075191062,
+    0.4319896414293955,
+    0.3986549060931121,
+    0.4403210565993325
+   ],
+   "cpu_s": 0.21875
+  },
+  {
+   "seed": "random_7_4901",
+   "step": 1,
+   "training": 0.4162707570315769,
+   "heldout": [
+    0.41706782055183184,
+    0.4171195561083799,
+    0.4173448682103773,
+    0.4171950449934863
+   ],
+   "mean": 0.4171818224660188,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    1.8586323789037257e-07,
+    0.9999999932305952,
+    0.9999970726205457,
+    2.8114282352745877e-06,
+    2.7385281375940988e-06,
+    2.5406881588047932e-06,
+    0.9999946576410891
+   ],
+   "cpu_s": 0.25
+  },
+  {
+   "seed": "random_7_4901",
+   "step": 2,
+   "training": 0.4159923181871689,
+   "heldout": [
+    0.4170499832223445,
+    0.4171692642397434,
+    0.4173460647450108,
+    0.41719695618479335
+   ],
+   "mean": 0.417190567097973,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 51,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 28,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 34,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    2.524468583855337e-11,
+    0.9999999987545471,
+    0.9999999995193067,
+    4.151364675268319e-10,
+    6.178595815311408e-10,
+    8.027257577194638e-10,
+    0.9999999998647553
+   ],
+   "cpu_s": 0.15625
+  },
+  {
+   "seed": "random_7_6431",
+   "step": 0,
+   "training": 0.49764877107895994,
+   "heldout": [
+    0.4971887144870127,
+    0.49735102822836147,
+    0.49728760533038213,
+    0.4974301129776422
+   ],
+   "mean": 0.4973143652558496,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.239716985523025,
+    0.7401948144491884,
+    0.33388916131498114,
+    0.502107007306815,
+    0.4474896573121195,
+    0.4429861844057096,
+    0.29361618968816117
+   ],
+   "cpu_s": 0.21875
+  },
+  {
+   "seed": "random_7_6431",
+   "step": 1,
+   "status": "AlmostSolved",
+   "decision": "discard update",
+   "cpu_s": 0.0
+  },
+  {
+   "seed": "near_7_2701",
+   "step": 0,
+   "training": 0.43712606483226457,
+   "heldout": [
+    0.43682571393808334,
+    0.4366847068122619,
+    0.4368481001800165,
+    0.43683813689703144
+   ],
+   "mean": 0.4367991644568483,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.874743748141727,
+    0.8394368668940465,
+    0.9192909885615109,
+    0.10687446224393998,
+    0.12998864705483923,
+    0.018748927280379274,
+    0.11091635982355741
+   ],
+   "cpu_s": 0.21875
+  },
+  {
+   "seed": "near_7_2701",
+   "step": 1,
+   "training": 0.41702284922542715,
+   "heldout": [
+    0.4168083214644927,
+    0.4167083272299404,
+    0.4168102018231032,
+    0.41679417450835116
+   ],
+   "mean": 0.41678025625647186,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 39,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 18,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 34,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999998374141257,
+    0.9999999603116808,
+    0.9999999444236284,
+    2.015878306446607e-08,
+    2.0802116967119813e-08,
+    5.502694075268188e-08,
+    1.6186272413545574e-07
+   ],
+   "cpu_s": 0.109375
+  },
+  {
+   "seed": "near_7_2701",
+   "step": 2,
+   "training": 0.416966829027934,
+   "heldout": [
+    0.4168245159083849,
+    0.4167155685127595,
+    0.4168206861250525,
+    0.41679167372042425
+   ],
+   "mean": 0.41678811106665525,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 16,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 25,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 34,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    1.000000003407759,
+    1.0000000002680418,
+    0.9999999950126621,
+    3.9275441198961046e-10,
+    3.9665309694524886e-10,
+    -1.533037413909517e-10,
+    6.75434109676466e-10
+   ],
+   "cpu_s": 0.125
+  },
+  {
+   "seed": "near_7_7183",
+   "step": 0,
+   "training": 0.42816769243764946,
+   "heldout": [
+    0.42787267487791175,
+    0.42785413390568383,
+    0.427891601543631,
+    0.427868448941043
+   ],
+   "mean": 0.4278717148170674,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.9774751112447211,
+    0.758140364159208,
+    0.9092579402296329,
+    0.09633775937272473,
+    0.058135840213893064,
+    0.07162810896369967,
+    0.1290248758161208
+   ],
+   "cpu_s": 0.21875
+  },
+  {
+   "seed": "near_7_7183",
+   "step": 1,
+   "training": 0.4170702837208329,
+   "heldout": [
+    0.4168091971321687,
+    0.4167645344392217,
+    0.4168075252575788,
+    0.41676564642565994
+   ],
+   "mean": 0.4167867258136573,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 47,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 25,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 36,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999999993141808,
+    0.9999996629816473,
+    0.9999999820991147,
+    1.7104763330588883e-08,
+    3.871970840149953e-08,
+    2.321969274916935e-08,
+    2.76560891657108e-07
+   ],
+   "cpu_s": 0.140625
+  },
+  {
+   "seed": "near_7_7183",
+   "step": 2,
+   "training": 0.41701731737300257,
+   "heldout": [
+    0.41680811781948496,
+    0.4167552876160738,
+    0.41682565911938113,
+    0.4167562529814222
+   ],
+   "mean": 0.4167863293840905,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 20,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 24,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 35,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    1.00000000016182,
+    0.9999999951699349,
+    1.0000000002745535,
+    -6.5662914690746035e-12,
+    1.3008323621022648e-09,
+    1.2971229049749722e-09,
+    1.802303130920125e-09
+   ],
+   "cpu_s": 0.109375
+  },
+  {
+   "seed": "near_7_4901",
+   "step": 0,
+   "training": 0.4347630750557393,
+   "heldout": [
+    0.43441544144547484,
+    0.4343722830250546,
+    0.43433540489367894,
+    0.4344143158196331
+   ],
+   "mean": 0.43438436129596036,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.8508373867547894,
+    0.9074784001855432,
+    0.9547456446162057,
+    0.0380429456077169,
+    0.09767655035028909,
+    0.06135695009209903,
+    0.08986212239335689
+   ],
+   "cpu_s": 0.25
+  },
+  {
+   "seed": "near_7_4901",
+   "step": 1,
+   "training": 0.41716480638292575,
+   "heldout": [
+    0.41677287390800344,
+    0.4167090540100067,
+    0.41669650598441155,
+    0.41670616413859374
+   ],
+   "mean": 0.41672114951025385,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 42,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 18,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 28,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999996948163732,
+    0.9999998376955274,
+    0.9999999987989459,
+    2.2848800206512172e-08,
+    1.6152308136408124e-07,
+    2.8021836592852592e-08,
+    2.562954354214446e-07
+   ],
+   "cpu_s": 0.125
+  },
+  {
+   "seed": "near_7_4901",
+   "step": 2,
+   "training": 0.4171163673978229,
+   "heldout": [
+    0.41675507548567625,
+    0.41668396864987345,
+    0.4166854169137264,
+    0.4166861192645406
+   ],
+   "mean": 0.41670264507845417,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 14,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 24,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 30,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999999962203978,
+    0.9999999988710819,
+    0.9999999992685679,
+    1.3471952824220846e-09,
+    5.341558435091279e-10,
+    1.3992705638185243e-09,
+    2.3593306662762916e-09
+   ],
+   "cpu_s": 0.09375
+  },
+  {
+   "seed": "near_7_6431",
+   "step": 0,
+   "training": 0.4357242736877548,
+   "heldout": [
+    0.4353760393300098,
+    0.4353204450356971,
+    0.435332358579976,
+    0.43534557532060814
+   ],
+   "mean": 0.4353436045665728,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.9417819498458156,
+    0.9307687045062932,
+    0.8675839168544798,
+    0.08672742274544047,
+    0.07774779610770788,
+    0.053096597346407245,
+    0.042293612593855515
+   ],
+   "cpu_s": 0.25
+  },
+  {
+   "seed": "near_7_6431",
+   "step": 1,
+   "training": 0.41707879999505604,
+   "heldout": [
+    0.41675248575718593,
+    0.4167061441049821,
+    0.41668482709795074,
+    0.4167039834871378
+   ],
+   "mean": 0.4167118601118141,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 43,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 22,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 32,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.999999999875654,
+    0.9999999935470852,
+    0.9999999856775749,
+    7.141664502928015e-09,
+    5.4877876964070635e-09,
+    1.069977509097599e-09,
+    7.200259566466674e-09
+   ],
+   "cpu_s": 0.125
+  },
+  {
+   "seed": "near_7_6431",
+   "step": 2,
+   "training": 0.4170638055080671,
+   "heldout": [
+    0.4167554117777037,
+    0.4167152781268767,
+    0.4166787378072071,
+    0.4167134902229751
+   ],
+   "mean": 0.4167157294836906,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 16,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 22,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 35,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999999996955218,
+    0.9999999998885761,
+    0.9999999991590603,
+    3.9193064649718785e-10,
+    1.1337819394727589e-10,
+    1.61478760766473e-10,
+    5.900545498615003e-10
+   ],
+   "cpu_s": 0.09375
+  },
+  {
+   "seed": "random_8_2701",
+   "step": 0,
+   "training": 0.5325542723286328,
+   "heldout": [
+    0.5329630628387874,
+    0.5329773257056383,
+    0.5331060039299038,
+    0.5332054995528397
+   ],
+   "mean": 0.5330629730067923,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.28971402953464365,
+    0.6561979889872553,
+    0.3965472587169477,
+    0.3663220349957953,
+    0.21348462310266314,
+    0.5442158776957728,
+    0.25589597118755475,
+    0.2776222157793663
+   ],
+   "cpu_s": 0.265625
+  },
+  {
+   "seed": "random_8_2701",
+   "step": 1,
+   "training": 0.41851289627432836,
+   "heldout": [
+    0.417377297185017,
+    0.4170313601087821,
+    0.4169857620268865,
+    0.41730689101811586
+   ],
+   "mean": 0.4171753275847004,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    3.9558763601661853e-08,
+    0.9999999945758173,
+    7.1916230049517736e-06,
+    0.9999927708535,
+    6.111386236480257e-07,
+    0.9999993802409812,
+    4.4777060673042696e-09,
+    7.531603754062811e-09
+   ],
+   "cpu_s": 0.265625
+  },
+  {
+   "seed": "random_8_2701",
+   "step": 2,
+   "training": 0.4183140622103956,
+   "heldout": [
+    0.4173832418903274,
+    0.41717870094483434,
+    0.4170639125546991,
+    0.4174429275802549
+   ],
+   "mean": 0.41726719574252896,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 48,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 27,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 43,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    2.936184380053606e-09,
+    1.0000000064235979,
+    1.4077828450445254e-08,
+    0.9999999830824919,
+    2.1050802590312857e-09,
+    0.9999999841967757,
+    1.7107969999992578e-09,
+    5.467298157506232e-09
+   ],
+   "cpu_s": 0.15625
+  },
+  {
+   "seed": "random_8_7183",
+   "step": 0,
+   "training": 0.5046128601748593,
+   "heldout": [
+    0.5050561079589606,
+    0.5052931216243589,
+    0.5055587010217693,
+    0.5049878108197564
+   ],
+   "mean": 0.5052239353562114,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.716113759420375,
+    0.38664209422709683,
+    0.5867489463250306,
+    0.2622377439253014,
+    0.14841492983558568,
+    0.3017398404091227,
+    0.2936967270496037,
+    0.3044059588078839
+   ],
+   "cpu_s": 0.25
+  },
+  {
+   "seed": "random_8_7183",
+   "step": 1,
+   "training": 0.4234122506577559,
+   "heldout": [
+    0.4234319081144168,
+    0.4232764707065855,
+    0.4238809984091577,
+    0.42320440486738264
+   ],
+   "mean": 0.42344844552438565,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.9999990308462674,
+    0.6938398929976265,
+    0.6835624956160897,
+    6.618866780829495e-07,
+    3.5404030062624805e-08,
+    3.6470079982631574e-06,
+    0.622592817768341,
+    1.4184729683462974e-06
+   ],
+   "cpu_s": 0.328125
+  },
+  {
+   "seed": "random_8_7183",
+   "step": 2,
+   "training": 0.4231994849062483,
+   "heldout": [
+    0.42354144099542707,
+    0.42336433573682347,
+    0.4239479986386517,
+    0.4232667844185562
+   ],
+   "mean": 0.4235301399473646,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 34,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.9999999974981055,
+    0.7390116216641895,
+    0.7021410521073739,
+    1.1480058481200108e-09,
+    -3.518231049795118e-10,
+    1.138140639639011e-09,
+    0.5588473247978143,
+    1.998193813761268e-09
+   ],
+   "cpu_s": 0.265625
+  },
+  {
+   "seed": "random_8_4901",
+   "step": 0,
+   "training": 0.5053187102244198,
+   "heldout": [
+    0.5132134335120193,
+    0.5126116035134936,
+    0.5128015232498221,
+    0.5118820483866259
+   ],
+   "mean": 0.5126271521654902,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.44430996015292856,
+    0.3187778474607997,
+    0.669024970284257,
+    0.20402149711279113,
+    0.3981287505291051,
+    0.44907801138252973,
+    0.27028617430666896,
+    0.24637278877092095
+   ],
+   "cpu_s": 0.265625
+  },
+  {
+   "seed": "random_8_4901",
+   "step": 1,
+   "status": "AlmostSolved",
+   "decision": "discard update",
+   "cpu_s": 0.0
+  },
+  {
+   "seed": "random_8_6431",
+   "step": 0,
+   "training": 0.48677791091533634,
+   "heldout": [
+    0.4886410691589748,
+    0.4881327852582225,
+    0.4882053754854429,
+    0.4876629730249889
+   ],
+   "mean": 0.4881605507319073,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.345325791198954,
+    0.2982132458761382,
+    0.12765044211274465,
+    0.6318874491807274,
+    0.33462354119418203,
+    0.35421213469429547,
+    0.5222052246611212,
+    0.3858821710818371
+   ],
+   "cpu_s": 0.265625
+  },
+  {
+   "seed": "random_8_6431",
+   "step": 1,
+   "training": 0.41573328078494026,
+   "heldout": [
+    0.4176799794465533,
+    0.4177884810594889,
+    0.4171922918909005,
+    0.4171566006454192
+   ],
+   "mean": 0.4174543382605905,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    4.846812830981758e-06,
+    2.367160489107143e-06,
+    1.0958051798467841e-06,
+    0.9999982210622214,
+    0.9999948041684437,
+    1.4885455454526495e-06,
+    0.9999951529223604,
+    2.023522930988068e-06
+   ],
+   "cpu_s": 0.296875
+  },
+  {
+   "seed": "random_8_6431",
+   "step": 2,
+   "training": 0.41557673780523596,
+   "heldout": [
+    0.41760594988662125,
+    0.41771406130491695,
+    0.417166230022729,
+    0.4170872471077407
+   ],
+   "mean": 0.417393372080502,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 47,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 26,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 35,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    -4.552094935388441e-10,
+    1.3052976649806581e-09,
+    6.189912099892366e-10,
+    0.999999996099854,
+    0.9999999980280252,
+    6.824797494519141e-10,
+    1.0000000028353793,
+    8.851816956537891e-10
+   ],
+   "cpu_s": 0.15625
+  },
+  {
+   "seed": "near_8_2701",
+   "step": 0,
+   "training": 0.44383840581771905,
+   "heldout": [
+    0.44364450429500696,
+    0.44353627943728924,
+    0.443640356078873,
+    0.4435357511271035
+   ],
+   "mean": 0.44358922273456813,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.8628302619114544,
+    0.884504068579076,
+    0.8461688239754189,
+    0.13451820362742356,
+    0.03722717851548903,
+    0.09575093360949682,
+    0.07230213670239424,
+    0.06669839307924742
+   ],
+   "cpu_s": 0.265625
+  },
+  {
+   "seed": "near_8_2701",
+   "step": 1,
+   "training": 0.41707613360105467,
+   "heldout": [
+    0.4167525237458596,
+    0.416744415258282,
+    0.4167459807080647,
+    0.4166983206668522
+   ],
+   "mean": 0.4167353100947646,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 47,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 21,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 40,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.999999620415049,
+    0.9999998099738011,
+    0.9999997175605058,
+    1.892289879458096e-07,
+    3.0380641301554096e-09,
+    3.776916516168907e-07,
+    3.100583654646624e-08,
+    2.510861067071123e-07
+   ],
+   "cpu_s": 0.15625
+  },
+  {
+   "seed": "near_8_2701",
+   "step": 2,
+   "training": 0.4170499750533844,
+   "heldout": [
+    0.41674659091990934,
+    0.41673677540063586,
+    0.4167484962356734,
+    0.4166958883836029
+   ],
+   "mean": 0.41673193773495537,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 17,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 20,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 29,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    1.0000000008630099,
+    1.0000000018077622,
+    0.9999999959996071,
+    1.877596767326809e-10,
+    3.492087433193853e-10,
+    3.1752684047913395e-11,
+    2.811711154837749e-10,
+    4.797273126324382e-10
+   ],
+   "cpu_s": 0.125
+  },
+  {
+   "seed": "near_8_7183",
+   "step": 0,
+   "training": 0.43907738908128235,
+   "heldout": [
+    0.43873411024682674,
+    0.4386971086532207,
+    0.43865776868997053,
+    0.4386694811298857
+   ],
+   "mean": 0.4386896171799759,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.9135103085336232,
+    0.7549503477599663,
+    0.9338113244231573,
+    0.08189086873789131,
+    0.024547181189175798,
+    0.09287625288415237,
+    0.11423735664304167,
+    0.08417635982899235
+   ],
+   "cpu_s": 0.25
+  },
+  {
+   "seed": "near_8_7183",
+   "step": 1,
+   "training": 0.417066855263646,
+   "heldout": [
+    0.41671548850019174,
+    0.4166956870726926,
+    0.41668110527248076,
+    0.4167278038464865
+   ],
+   "mean": 0.41670502117296293,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 50,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 23,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 37,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999999857581366,
+    0.9999999857340133,
+    0.9999999998775195,
+    3.1024297433400623e-09,
+    5.679178993888894e-09,
+    7.552028142783981e-09,
+    3.751540779576545e-09,
+    8.54510243436077e-09
+   ],
+   "cpu_s": 0.140625
+  },
+  {
+   "seed": "near_8_7183",
+   "step": 2,
+   "training": 0.41703549520136074,
+   "heldout": [
+    0.41670652902975613,
+    0.41668980749474094,
+    0.41668296414792194,
+    0.41672330265749913
+   ],
+   "mean": 0.41670065083247954,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 13,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 17,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 32,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.999999998516737,
+    0.9999999957670286,
+    0.9999999994394072,
+    1.2291644351449608e-09,
+    8.049716325419622e-10,
+    1.2100721442303044e-09,
+    1.2235998576873664e-09,
+    1.809015754717023e-09
+   ],
+   "cpu_s": 0.09375
+  },
+  {
+   "seed": "near_8_4901",
+   "step": 0,
+   "training": 0.44347254804406516,
+   "heldout": [
+    0.4431351211777809,
+    0.4430493445712856,
+    0.4430411571577781,
+    0.4431017027165827
+   ],
+   "mean": 0.44308183140585683,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.845451584816824,
+    0.9057897128999971,
+    0.9257030666910671,
+    0.034854789596901824,
+    0.09410150744064547,
+    0.10396104429858748,
+    0.03679607308645538,
+    0.05334222116952193
+   ],
+   "cpu_s": 0.25
+  },
+  {
+   "seed": "near_8_4901",
+   "step": 1,
+   "training": 0.4171720574693694,
+   "heldout": [
+    0.41674415794550573,
+    0.41669328109005094,
+    0.41669375474079057,
+    0.416707041237735
+   ],
+   "mean": 0.41670955875352056,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 54,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 23,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 27,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999999917688183,
+    0.9999999822613186,
+    0.9999999999221546,
+    9.243085382078198e-10,
+    1.7635042536558353e-08,
+    2.4919049372669648e-09,
+    4.1859638523371015e-09,
+    8.104888524740948e-10
+   ],
+   "cpu_s": 0.140625
+  },
+  {
+   "seed": "near_8_4901",
+   "step": 2,
+   "training": 0.41716290003211165,
+   "heldout": [
+    0.4167381243935159,
+    0.41668821309316884,
+    0.4166898590992896,
+    0.41670637200913574
+   ],
+   "mean": 0.41670564214877753,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 18,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 23,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 32,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999999971577557,
+    0.9999999989164979,
+    1.000000000149914,
+    7.808306438081914e-10,
+    2.0384175282743065e-10,
+    6.970620688284607e-10,
+    7.485226814436272e-10,
+    1.3455764022445324e-09
+   ],
+   "cpu_s": 0.125
+  },
+  {
+   "seed": "near_8_6431",
+   "step": 0,
+   "training": 0.44842783825768756,
+   "heldout": [
+    0.4483690007356134,
+    0.44835249191947335,
+    0.4483768152282099,
+    0.44833123163470884
+   ],
+   "mean": 0.4483573848795014,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.9144221861190572,
+    0.8620998358550118,
+    0.8332435390363844,
+    0.1343961536645608,
+    0.043706193451015216,
+    0.05341176263237181,
+    0.09514325658633564,
+    0.06357707265526294
+   ],
+   "cpu_s": 0.21875
+  },
+  {
+   "seed": "near_8_6431",
+   "step": 1,
+   "training": 0.41706583106804457,
+   "heldout": [
+    0.41673426075701275,
+    0.41671748914629064,
+    0.41667707217818756,
+    0.41676076113576604
+   ],
+   "mean": 0.41672239580431425,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 41,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 26,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 37,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999999997023915,
+    0.999999629592651,
+    0.9999991279540461,
+    3.6260913507207194e-07,
+    5.764568449610924e-09,
+    3.410669780887884e-07,
+    2.403142850663389e-07,
+    2.9299594491488256e-07
+   ],
+   "cpu_s": 0.140625
+  },
+  {
+   "seed": "near_8_6431",
+   "step": 2,
+   "training": 0.417047890247264,
+   "heldout": [
+    0.4167277567198742,
+    0.41671248621827034,
+    0.4166734340943316,
+    0.4167442650456817
+   ],
+   "mean": 0.41671448551953943,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 17,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 25,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 36,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    1.000000000627275,
+    0.9999999969384779,
+    1.000000000241333,
+    2.6517280797770763e-10,
+    5.340627007747749e-10,
+    2.737663376300982e-10,
+    2.7245571601395484e-10,
+    8.474566127403599e-10
+   ],
+   "cpu_s": 0.109375
+  },
+  {
+   "seed": "random_9_2701",
+   "step": 0,
+   "training": 0.5543849716937376,
+   "heldout": [
+    0.5595234946870954,
+    0.5593738066144713,
+    0.5593716679563698,
+    0.5591403515731901
+   ],
+   "mean": 0.5593523302077816,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.33266346559852095,
+    0.5879871038602323,
+    0.43250454557730733,
+    0.1426535277462322,
+    0.3929652841456078,
+    0.1965309119931816,
+    0.2523414078835145,
+    0.24207972714852774,
+    0.4202740260468765
+   ],
+   "cpu_s": 0.25
+  },
+  {
+   "seed": "random_9_2701",
+   "step": 1,
+   "training": 0.42227591244001317,
+   "heldout": [
+    0.42284680305200206,
+    0.42294464563360734,
+    0.4228956708277749,
+    0.4222823365034587
+   ],
+   "mean": 0.4227423640042108,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.5079016172354864,
+    0.9999987208721364,
+    0.813596620819432,
+    1.136590478129947e-05,
+    0.36195827772495887,
+    2.3755817993548487e-06,
+    0.31652680842380676,
+    3.555428319387369e-06,
+    6.580092655966859e-07
+   ],
+   "cpu_s": 0.28125
+  },
+  {
+   "seed": "random_9_2701",
+   "step": 2,
+   "training": 0.4176508818788669,
+   "heldout": [
+    0.41705151311104105,
+    0.41738226779725196,
+    0.4171158001730618,
+    0.4169809911815716
+   ],
+   "mean": 0.4171326430657316,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 25,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 24,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 41,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999989471879238,
+    1.000000000452692,
+    1.0000000413925312,
+    1.540970389847808e-09,
+    2.74678385740432e-07,
+    1.5783217069279901e-09,
+    7.286883178813604e-07,
+    1.5852763900714808e-09,
+    2.8955812200071097e-09
+   ],
+   "cpu_s": 0.21875
+  },
+  {
+   "seed": "random_9_7183",
+   "step": 0,
+   "training": 0.48297489452855435,
+   "heldout": [
+    0.48407469695764277,
+    0.48443205410969303,
+    0.48435520812726757,
+    0.4840218542660556
+   ],
+   "mean": 0.4842209533651647,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.35456014648957634,
+    0.3538928730581873,
+    0.4435824244206794,
+    0.19503202745238588,
+    0.10921535567760114,
+    0.34281278762249945,
+    0.5956716482260109,
+    0.06655051029370866,
+    0.5386822267593505
+   ],
+   "cpu_s": 0.375
+  },
+  {
+   "seed": "random_9_7183",
+   "step": 1,
+   "training": 0.41607259586412054,
+   "heldout": [
+    0.4173454650354509,
+    0.4175133645512137,
+    0.4173487496137381,
+    0.41745877690952815
+   ],
+   "mean": 0.4174165890274827,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    3.76182102808769e-06,
+    1.3046707556798366e-05,
+    0.9999947478726336,
+    1.810751487580436e-06,
+    1.0349526144715357e-07,
+    3.870162663933149e-06,
+    0.9999961294487794,
+    1.1248522872275402e-06,
+    0.9999854048883028
+   ],
+   "cpu_s": 0.3125
+  },
+  {
+   "seed": "random_9_7183",
+   "step": 2,
+   "status": "AlmostSolved",
+   "decision": "discard update",
+   "cpu_s": 0.0
+  },
+  {
+   "seed": "random_9_4901",
+   "step": 0,
+   "training": 0.4963002069598398,
+   "heldout": [
+    0.4959709638411737,
+    0.49569855779864,
+    0.4957835728758221,
+    0.4959618250918991
+   ],
+   "mean": 0.4958537299018837,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.1092391601586234,
+    0.32577088647410457,
+    0.42108944797651726,
+    0.16193813902130638,
+    0.5662822642243261,
+    0.29316539648691514,
+    0.2047109313118789,
+    0.3446293617730532,
+    0.5731744125732752
+   ],
+   "cpu_s": 0.296875
+  },
+  {
+   "seed": "random_9_4901",
+   "step": 1,
+   "training": 0.4173134074054385,
+   "heldout": [
+    0.4170917755835437,
+    0.4169633223605181,
+    0.4170391821736144,
+    0.4173922888943274
+   ],
+   "mean": 0.41712164225300086,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 27,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 35,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    2.4276051504334003e-07,
+    0.9999988934585098,
+    6.862067052561805e-07,
+    3.2837692089142936e-07,
+    0.9999990720358051,
+    2.924768176172535e-07,
+    4.857469875474607e-07,
+    4.7344694551316965e-07,
+    0.9999995254928169
+   ],
+   "cpu_s": 0.21875
+  },
+  {
+   "seed": "random_9_4901",
+   "step": 2,
+   "training": 0.41687929470398205,
+   "heldout": [
+    0.4169542497168892,
+    0.41677862256180803,
+    0.4168875356124674,
+    0.41721800454449964
+   ],
+   "mean": 0.416959603108916,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 63,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 25,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 41,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    5.532873357567938e-10,
+    0.9999999951314649,
+    5.246613975995652e-10,
+    6.266275359771381e-10,
+    0.9999999939658699,
+    5.621168157967521e-10,
+    6.016102383282311e-10,
+    2.64080450899566e-09,
+    1.0000000054165148
+   ],
+   "cpu_s": 0.25
+  },
+  {
+   "seed": "random_9_6431",
+   "step": 0,
+   "training": 0.5235368997690975,
+   "heldout": [
+    0.5171198898207203,
+    0.5170424253855739,
+    0.5162645776590242,
+    0.5177902689261931
+   ],
+   "mean": 0.5170542904478779,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.12295504599533963,
+    0.10822314335739482,
+    0.27861646811244656,
+    0.4256650105609546,
+    0.32291838454204697,
+    0.5962532773204703,
+    0.16466468468161036,
+    0.6005846629180227,
+    0.380119322511714
+   ],
+   "cpu_s": 0.390625
+  },
+  {
+   "seed": "random_9_6431",
+   "step": 1,
+   "training": 0.4199274594378665,
+   "heldout": [
+    0.41690140638653544,
+    0.41697275600379097,
+    0.41645883209437,
+    0.4178904739033717
+   ],
+   "mean": 0.41705586709701703,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 45,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 23,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 35,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    1.168881480300999e-06,
+    5.185329508424434e-09,
+    1.5799197654964992e-07,
+    0.9999988160152831,
+    2.3752711729293693e-07,
+    0.9999994952854038,
+    3.0239942690814447e-09,
+    0.9999996113988028,
+    5.046906135453144e-07
+   ],
+   "cpu_s": 0.140625
+  },
+  {
+   "seed": "random_9_6431",
+   "step": 2,
+   "training": 0.41950247074144154,
+   "heldout": [
+    0.41675026496079826,
+    0.4168479204427674,
+    0.41632947542349663,
+    0.41774815863692816
+   ],
+   "mean": 0.4169189548659976,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 19,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 25,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 34,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    5.7322640006068515e-11,
+    1.3883794299549548e-10,
+    -6.874825206626306e-11,
+    0.9999999947281675,
+    -7.424359359907196e-11,
+    1.0000000061559795,
+    2.0014506757437432e-10,
+    0.9999999985073359,
+    3.573726157206003e-10
+   ],
+   "cpu_s": 0.109375
+  },
+  {
+   "seed": "near_9_2701",
+   "step": 0,
+   "training": 0.4529754533572658,
+   "heldout": [
+    0.4528316153508534,
+    0.452796185106131,
+    0.45283251433289945,
+    0.45288777387333295
+   ],
+   "mean": 0.45283702216580424,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.8124004175061612,
+    0.8995464151439145,
+    0.8179395718812978,
+    0.032431766271770794,
+    0.112018890618921,
+    0.059180684405500214,
+    0.07408578669385961,
+    0.07032683122108707,
+    0.12206963625748729
+   ],
+   "cpu_s": 0.1875
+  },
+  {
+   "seed": "near_9_2701",
+   "step": 1,
+   "training": 0.41719416002733667,
+   "heldout": [
+    0.41676546300193595,
+    0.41672498526278967,
+    0.4167346063010714,
+    0.41672883602486077
+   ],
+   "mean": 0.4167384726476645,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 43,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 22,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 44,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999996394221248,
+    0.9999999977619518,
+    0.9999987468813156,
+    7.684248413139694e-09,
+    3.519721633842661e-07,
+    3.0342932740784166e-07,
+    4.264281122474631e-07,
+    5.211322354289145e-07,
+    5.2885218631851655e-09
+   ],
+   "cpu_s": 0.125
+  },
+  {
+   "seed": "near_9_2701",
+   "step": 2,
+   "training": 0.4171471378556232,
+   "heldout": [
+    0.4167782086133034,
+    0.4167313466902083,
+    0.4167434468527943,
+    0.4167310684307801
+   ],
+   "mean": 0.41674601764677155,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 13,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 24,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 35,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999999996918535,
+    0.999999999637078,
+    0.9999999993433415,
+    2.381105732293021e-10,
+    9.641276753876582e-11,
+    2.460533545393861e-10,
+    2.5108849644753296e-10,
+    2.521461001609418e-10,
+    2.4391602372201355e-10
+   ],
+   "cpu_s": 0.09375
+  },
+  {
+   "seed": "near_9_7183",
+   "step": 0,
+   "training": 0.45690138735916885,
+   "heldout": [
+    0.4570432009928822,
+    0.456964521551312,
+    0.4568676076108525,
+    0.45695778232109163
+   ],
+   "mean": 0.45695827811903456,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.8685638062231843,
+    0.7772143989708817,
+    0.8446372528243187,
+    0.049736761145485045,
+    0.04656161182725504,
+    0.08183677396013966,
+    0.16012300641739902,
+    0.02193481762509067,
+    0.14939157100624595
+   ],
+   "cpu_s": 0.21875
+  },
+  {
+   "seed": "near_9_7183",
+   "step": 1,
+   "training": 0.4168940486426158,
+   "heldout": [
+    0.41679891229679666,
+    0.41675769511382377,
+    0.41676199364471356,
+    0.4166957781712922
+   ],
+   "mean": 0.4167535948066565,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 43,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 23,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 28,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999999955073912,
+    0.9999990038868221,
+    0.9999999412022844,
+    1.093713360390518e-08,
+    4.156160449896675e-07,
+    3.877446993498224e-07,
+    1.932596905115928e-07,
+    4.40385738960009e-09,
+    4.744207529868441e-08
+   ],
+   "cpu_s": 0.109375
+  },
+  {
+   "seed": "near_9_7183",
+   "step": 2,
+   "training": 0.4168535121557112,
+   "heldout": [
+    0.4168342761808893,
+    0.41678638881564867,
+    0.41679863521868554,
+    0.41672296253277774
+   ],
+   "mean": 0.4167855656870003,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 14,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 22,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 28,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    1.0000000032575045,
+    0.9999999993617281,
+    0.9999999954675522,
+    2.749719863885883e-10,
+    3.8814876845865775e-10,
+    3.88277180194866e-10,
+    3.9473669062028585e-10,
+    4.857566242104966e-10,
+    -1.867300448366216e-11
+   ],
+   "cpu_s": 0.09375
+  },
+  {
+   "seed": "near_9_4901",
+   "step": 0,
+   "training": 0.4584303607540656,
+   "heldout": [
+    0.4580384781885599,
+    0.45798561711977304,
+    0.4581400863538668,
+    0.45822877987589883
+   ],
+   "mean": 0.4580982403845247,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.7967369869808094,
+    0.881978928293426,
+    0.8432747089117096,
+    0.0308364887539946,
+    0.14159250165381523,
+    0.04890279893225868,
+    0.03307763178982981,
+    0.0992650356196417,
+    0.12433491906451564
+   ],
+   "cpu_s": 0.203125
+  },
+  {
+   "seed": "near_9_4901",
+   "step": 1,
+   "training": 0.4169340237103155,
+   "heldout": [
+    0.41686191337111356,
+    0.41670089873580385,
+    0.4169405956349367,
+    0.41684160261204817
+   ],
+   "mean": 0.41683625258847556,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 48,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 22,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 34,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.999999519054062,
+    1.0000000004120801,
+    0.9999998528339771,
+    1.1147032999326628e-07,
+    1.2463701381682969e-07,
+    9.076962638292347e-08,
+    1.0826199022691762e-07,
+    9.600240823742666e-08,
+    9.655860810939819e-08
+   ],
+   "cpu_s": 0.140625
+  },
+  {
+   "seed": "near_9_4901",
+   "step": 2,
+   "training": 0.41684939529589426,
+   "heldout": [
+    0.41682887965157744,
+    0.41665505732962205,
+    0.41689312380664456,
+    0.41679771200352955
+   ],
+   "mean": 0.4167936931978434,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 20,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 21,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 36,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999999944855388,
+    0.9999999938510276,
+    0.9999999934116552,
+    2.586003182875564e-09,
+    2.6018830396014036e-09,
+    2.5965474882270325e-09,
+    2.5478400506333455e-09,
+    2.4736618953900646e-09,
+    5.445835318826518e-09
+   ],
+   "cpu_s": 0.109375
+  },
+  {
+   "seed": "near_9_6431",
+   "step": 0,
+   "training": 0.4573736023499353,
+   "heldout": [
+    0.457012317012083,
+    0.45696547340907323,
+    0.45702799776076575,
+    0.45702683212818884
+   ],
+   "mean": 0.4570081550775277,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 65,
+     "success": false
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 65,
+     "success": false
+    }
+   ],
+   "outcome_traces": [
+    0.8787331996525105,
+    0.8105774275546577,
+    0.8217903616965888,
+    0.10126946185564631,
+    0.045250834674696275,
+    0.10325622703784755,
+    0.04307985591321378,
+    0.12365774879058816,
+    0.0723848828242517
+   ],
+   "cpu_s": 0.1875
+  },
+  {
+   "seed": "near_9_6431",
+   "step": 1,
+   "training": 0.4170997227951996,
+   "heldout": [
+    0.4167634890821196,
+    0.41672457278289143,
+    0.416706786723708,
+    0.4167478859870619
+   ],
+   "mean": 0.4167356836439452,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 43,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 22,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 37,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    0.9999999961858221,
+    0.9999995393452874,
+    0.9999987149263503,
+    7.059220613486958e-07,
+    5.755064537882565e-07,
+    5.3495963348903984e-08,
+    1.2168418033918228e-07,
+    1.5777357584003573e-07,
+    1.3516030582299253e-07
+   ],
+   "cpu_s": 0.125
+  },
+  {
+   "seed": "near_9_6431",
+   "step": 2,
+   "training": 0.41707311957552246,
+   "heldout": [
+    0.41675209481534775,
+    0.416719532581274,
+    0.41669913886394777,
+    0.4167342886935838
+   ],
+   "mean": 0.4167262637385383,
+   "fitting": [
+    {
+     "temperature": 0.025,
+     "iterations": 15,
+     "success": true
+    },
+    {
+     "temperature": 0.005,
+     "iterations": 21,
+     "success": true
+    },
+    {
+     "temperature": 0.001,
+     "iterations": 24,
+     "success": true
+    }
+   ],
+   "outcome_traces": [
+    1.00000000106584,
+    0.9999999982065806,
+    0.9999999981832335,
+    1.6449179206546865e-10,
+    1.677830312322718e-10,
+    4.621155255200485e-10,
+    4.711501726142135e-10,
+    4.775375938037706e-10,
+    8.012670852828019e-10
+   ],
+   "cpu_s": 0.09375
+  }
+ ]
+}

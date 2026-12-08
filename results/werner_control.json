@@ -1,0 +1,23 @@
+{
+  "model": "werner",
+  "solver": "Clarabel",
+  "status": "AlmostSolved",
+  "strategies": 81,
+  "visibility": 1.0000000000166738,
+  "primal_value": 1.0000000000166738,
+  "dual_value": 1.0000000000604148,
+  "gap": 4.374101081339177e-11,
+  "primal_residual": 1.5229892536418945e-10,
+  "dual_residual": 2.0741718545757087e-10,
+  "iterations": 9,
+  "min_hidden_eigenvalue": -1.0152819439379176e-11,
+  "marginal_max_frobenius": 3.829734355665075e-14,
+  "solve_s": 0.1119981,
+  "direct_trace_error": 4.8074067159589095e-17,
+  "exact_hidden_states_at_v1": 9,
+  "n10_process_cpu_s": 0.09375,
+  "prior_n10_seconds_charged": 2.595,
+  "measured_n1_extended_orbit_cpu_s": 23.34375,
+  "conservative_n10_share": 0.10328435609334487,
+  "accounting": "one N10 control, denominator excludes all other N1 studies and shared QA"
+}

@@ -1,0 +1,18 @@
+{
+  "visibility": "4421/12500",
+  "scope": "all POVMs by analytic proof in docs/derivation.md",
+  "coefficient_a": "302/9375",
+  "coefficient_b": "-36/3125",
+  "neumann_ratio": "54/151",
+  "hidden_rays": "normalized Haar on CP2; Bob receives Q transpose",
+  "test_frame": "first three columns of real 4D Householder reflector (1,2,3,4); complex phases",
+  "weights": [
+    "0.928888888888888888888889",
+    "0.715555555555555555555556",
+    "0.36",
+    "0.995555555555555555555556"
+  ],
+  "quadrature": "5 Boole radial nodes on each interval; 6 Pauli directions x 4 phases",
+  "decimal_precision": 80,
+  "max_frobenius_residual": "1.82281640186e-81"
+}

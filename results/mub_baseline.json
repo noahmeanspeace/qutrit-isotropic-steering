@@ -1,0 +1,18 @@
+{
+  "model": "isotropic",
+  "solver": "Clarabel",
+  "status": "Solved",
+  "strategies": 81,
+  "visibility": 0.48176274613051195,
+  "primal_value": 0.48176274613051195,
+  "dual_value": 0.4817627461553498,
+  "gap": 2.483785399576277e-11,
+  "primal_residual": 1.1491763299251716e-10,
+  "dual_residual": 5.2055302213628e-11,
+  "iterations": 9,
+  "min_hidden_eigenvalue": -7.153493928509387e-12,
+  "marginal_max_frobenius": 5.25725229466369e-14,
+  "solve_s": 0.1639747,
+  "analytic": 0.4817627457812106,
+  "error": 3.4930136560973324e-10
+}
